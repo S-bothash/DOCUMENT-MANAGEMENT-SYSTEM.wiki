@@ -1,5 +1,6 @@
 
 DOCUMENT MANAGEMENT SYSTEM
+
  A document management system is usually a computerized system used to store, share, track, and manage files or documents. Some systems include history tracking where a log of the various versions created and modified by different users is recorded.
 
 Problems the document management system is trying to address.
